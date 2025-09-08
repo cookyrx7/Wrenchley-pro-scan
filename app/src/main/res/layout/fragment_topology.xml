@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="@color/black">
+    <Button android:id="@+id/scanTopologyBtn" android:text="Scan Modules"/>
+    <TextView android:id="@+id/topologyHint" android:text="Finds ECUs by probing headers 7E0-7EF with OBD/UDS requests." android:textColor="@color/wrenchley_mint" android:paddingTop="6dp"/>
+    <ListView android:id="@+id/topologyList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

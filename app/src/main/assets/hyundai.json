@@ -1,0 +1,1 @@
+{"brand":"Hyundai/Kia","items":[{"name":"Read VIN (F190)","header":"7E0","request":"22F190","expect":"62F190"},{"name":"Radiator Fan ON (demo)","header":"7E0","request":"2F0101","expect":"6F0101"},{"name":"Radiator Fan OFF (demo)","header":"7E0","request":"2F0100","expect":"6F0100"}]}

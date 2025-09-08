@@ -1,0 +1,9 @@
+<resources>
+  <string name="app_name">Wrenchley Pro Scan</string>
+  <string name="tab_dash">Dashboard</string>
+  <string name="tab_live">Live</string>
+  <string name="tab_dtcs">DTCs</string>
+  <string name="tab_service">Service</string>
+  <string name="tab_topology">Topology</string>
+  <string name="tab_adapter">Adapter</string>
+</resources>

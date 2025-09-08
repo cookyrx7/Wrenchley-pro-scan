@@ -1,0 +1,1 @@
+{"brand":"Peugeot/Citroën (PSA)","items":[{"name":"Read VIN (F190)","header":"7E0","request":"22F190","expect":"62F190"},{"name":"DPF Regeneration (demo)","header":"7E0","request":"3101FF40","expect":"71"}]}

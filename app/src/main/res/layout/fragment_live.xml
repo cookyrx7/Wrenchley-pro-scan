@@ -1,0 +1,43 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/black">
+    <LinearLayout android:orientation="vertical" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/startLiveBtn" android:text="Start"/>
+        <Button android:id="@+id/stopLiveBtn" android:text="Stop"/>
+
+        <TextView android:text="RPM" android:textColor="@color/wrenchley_mint"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeRpm" android:max="8000" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valRpm" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="Speed (km/h)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeSpd" android:max="240" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valSpd" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="Coolant (°C)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeEct" android:max="150" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valEct" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="Boost (kPa est.)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeBoost" android:max="250" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valBoost" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="MAF (g/s)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeMaf" android:max="400" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valMaf" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="Battery (V est.)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeBat" android:max="160" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valBat" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="STFT / LTFT (%)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeStft" android:max="50" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valStft" android:textColor="@color/wrenchley_mint"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeLtft" android:max="50" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valLtft" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:text="Commanded EQ Ratio (λ)" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/gaugeLambda" android:max="300" android:layout_width="match_parent" android:layout_height="10dp"/>
+        <TextView android:id="@+id/valLambda" android:textColor="@color/wrenchley_mint"/>
+
+        <TextView android:id="@+id/liveOutput" android:textColor="@color/wrenchley_mint" android:paddingTop="10dp"/>
+    </LinearLayout>
+</ScrollView>

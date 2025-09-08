@@ -1,0 +1,1 @@
+{"brand":"Mercedes-Benz","items":[{"name":"Read VIN (F190)","header":"7E0","request":"22F190","expect":"62F190"},{"name":"SAS Reset (demo)","header":"7E0","request":"3101FF30","expect":"71"}]}

@@ -1,0 +1,8 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/black">
+  <LinearLayout android:orientation="vertical" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:text="Service Functions" android:textColor="@color/wrenchley_mint"/>
+    <Button android:id="@+id/oilResetBtn" android:text="Oil/Service Reset (generic)"/>
+    <Button android:id="@+id/udsCustomBtn" android:text="Send UDS Custom (Header + Data)"/>
+    <TextView android:id="@+id/serviceOutput" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+  </LinearLayout>
+</ScrollView>

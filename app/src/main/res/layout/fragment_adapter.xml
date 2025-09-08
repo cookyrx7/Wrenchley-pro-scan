@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="12dp" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent">
+    <Switch android:id="@+id/useBleSwitch" android:text="Use BLE" android:checked="false"/>
+    <Button android:id="@+id/scanBtn" android:text="Scan Devices"/>
+    <Button android:id="@+id/scanBleBtn" android:text="Scan BLE"/>
+    <ListView android:id="@+id/deviceList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <Button android:id="@+id/connectBtn" android:text="Connect"/>
+    <CheckBox android:id="@+id/use29bit" android:text="29-bit IDs (ATSP7/extended)" android:textColor="@color/wrenchley_mint"/>
+    <CheckBox android:id="@+id/enableFd" android:text="Enable CAN-FD (adapter must support)" android:textColor="@color/wrenchley_mint"/>
+    <EditText android:id="@+id/scriptBox" android:hint="Adapter setup commands (one per line). Example:
+# Classic 500k 11-bit
+ATSP6
+ATAL
+ATCAF1
+
+# OBDLink CAN-FD (edit for your adapter)
+STP 500000
+STF 2000000
+" android:textColor="@color/wrenchley_mint" android:background="#1A1A1A" android:minLines="5" android:maxLines="8"/>
+    <Button android:id="@+id/runScriptBtn" android:text="Run Adapter Cmds"/>
+    <TextView android:id="@+id/adapterStatus" android:textColor="@color/wrenchley_mint" android:paddingTop="8dp"/>
+</LinearLayout>

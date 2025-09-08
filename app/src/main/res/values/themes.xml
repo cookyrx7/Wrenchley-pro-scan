@@ -1,0 +1,7 @@
+<resources>
+  <style name="Theme.WrenchleyPro" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/wrenchley_dark</item>
+    <item name="colorOnPrimary">@color/wrenchley_mint</item>
+    <item name="android:statusBarColor">@color/black</item>
+  </style>
+</resources>

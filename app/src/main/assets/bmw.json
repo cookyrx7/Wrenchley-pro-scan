@@ -1,0 +1,1 @@
+{"brand":"BMW","items":[{"name":"Read VIN (F190)","header":"7E0","request":"22F190","expect":"62F190"},{"name":"Tester Present","header":"7DF","request":"3E00","expect":"7E00"},{"name":"Fan Test (demo)","header":"7E0","request":"3101AA","expect":"71"}]}
